@@ -37,12 +37,11 @@ export const About = () => {
                 complex mathematical models and translating them into scalable,
                 production-ready applications.
               </p>
-              
+              <br></br>
               <p className="text-lg leading-relaxed text-muted-foreground">
                 Currently, my core focus revolves around algorithmic trading, 
                 optimizing reinforcement learning pipelines, and multimodal 
-                agents. I am actively building PatternProof, a system for automated 
-                mathematical proof verification.{" "}
+                agents. I am actively building PatternProof, an agentic system for detection and auiting of Dark Patterns as per the DPDP and CCPA Guidelines 2023.<br></br>{" "}
                 <Link
                   href="https://github.com/coder-utkarshchaudhary/patternproof-mvp"
                   target="_blank"
@@ -51,7 +50,7 @@ export const About = () => {
                   Check here <ExternalLink className="ml-1 h-4 w-4" />
                 </Link>
               </p>
-
+              <br></br>
               <p className="text-lg leading-relaxed text-muted-foreground">
                 My philosophy is simple: bridge the gap between state-of-the-art 
                 research and practical engineering. Whether it's fine-tuning LLMs 
@@ -66,15 +65,27 @@ export const About = () => {
               viewport={{ once: true }}
               className="pt-6"
             >
-              <h3 className="text-2xl font-semibold mb-6 flex items-center gap-2">
-                <BookOpen className="text-primary h-6 w-6" /> Education
+              <h3 className="text-3xl font-semibold mb-6 flex items-center gap-2">
+                <BookOpen className="text-primary h-8 w-8" /> Education
               </h3>
               <div className="border-l-2 border-border pl-6 space-y-6">
                 <div className="relative">
-                  <div className="absolute -left-[31px] top-1 h-4 w-4 rounded-full bg-primary/20 border-2 border-primary"></div>
-                  <h4 className="text-xl font-medium">B.Tech in Computer Science</h4>
+                  <div className="absolute -left-[33px] top-1 h-4 w-4 rounded-full bg-primary/20 border-2 border-primary"></div>
+                  <h4 className="text-xl font-medium">B.Tech in Computer Science and Engineering</h4>
                   <p className="text-muted-foreground">Delhi Technological University (DTU)</p>
-                  <p className="text-sm text-slate-500 mt-1">2021 — 2025</p>
+                  <p className="text-sm text-slate-500 mt-1">2023 — 2027</p>
+                </div>
+                <div className="relative">
+                  <div className="absolute -left-[33px] top-1 h-4 w-4 rounded-full bg-primary/20 border-2 border-primary"></div>
+                  <h4 className="text-xl font-medium">Class 12</h4>
+                  <p className="text-muted-foreground">Vikas Bharati Public School</p>
+                  <p className="text-sm text-slate-500 mt-1">2022 — 2023</p>
+                </div>
+                <div className="relative">
+                  <div className="absolute -left-[33px] top-1 h-4 w-4 rounded-full bg-primary/20 border-2 border-primary"></div>
+                  <h4 className="text-xl font-medium">Class 10</h4>
+                  <p className="text-muted-foreground">Vikas Bharati Public School</p>
+                  <p className="text-sm text-slate-500 mt-1">2020 — 2021</p>
                 </div>
               </div>
             </motion.div>
@@ -97,15 +108,27 @@ export const About = () => {
                 <ul className="space-y-3">
                   <li className="flex items-center text-muted-foreground">
                     <span className="h-1.5 w-1.5 bg-primary rounded-full mr-3"></span>
+                    Computer Vision
+                  </li>
+                  <li className="flex items-center text-muted-foreground">
+                    <span className="h-1.5 w-1.5 bg-primary rounded-full mr-3"></span>
+                    Data Science, Analysis and Visualisation
+                  </li>
+                  <li className="flex items-center text-muted-foreground">
+                    <span className="h-1.5 w-1.5 bg-primary rounded-full mr-3"></span>
+                    Natural Language Processing and Agentic AI
+                  </li>
+                  <li className="flex items-center text-muted-foreground">
+                    <span className="h-1.5 w-1.5 bg-primary rounded-full mr-3"></span>
                     Quantitative Finance & Algorithmic Trading
                   </li>
                   <li className="flex items-center text-muted-foreground">
                     <span className="h-1.5 w-1.5 bg-primary rounded-full mr-3"></span>
-                    Reinforcement Learning Environments
+                    Reinforcement Learning
                   </li>
                   <li className="flex items-center text-muted-foreground">
                     <span className="h-1.5 w-1.5 bg-primary rounded-full mr-3"></span>
-                    Multimodal AI Systems
+                    Diffusion and Generative models
                   </li>
                   <li className="flex items-center text-muted-foreground">
                     <span className="h-1.5 w-1.5 bg-primary rounded-full mr-3"></span>
@@ -129,7 +152,7 @@ export const About = () => {
                   <h3 className="text-xl font-semibold">Learning Goals</h3>
                 </div>
                 <div className="flex flex-wrap gap-2">
-                  {["Diffusion Models", "GPU Programming (CUDA)", "Advanced Convex Optimization", "Stochastic Calculus"].map((tag) => (
+                  {["Diffusion Models", "IaaC", "CUDA Programming", "Advanced Optimization Algorithms", "Stochastic Calculus", "Advanced Probability and Statistics", "Manifolds", "Variational Inference"].map((tag) => (
                     <span key={tag} className="px-3 py-1 bg-secondary text-secondary-foreground text-sm rounded-full border border-border">
                       {tag}
                     </span>

@@ -6,10 +6,10 @@ import { Briefcase, Calendar, MapPin } from "lucide-react";
 
 const experiences = [
   {
-    role: "AI/ML Backend Engineer",
+    role: "Applied AI-ML and Backend Engineer",
     company: "Wanderlust",
     type: "Freelance",
-    date: "Jan 2024 - Present",
+    date: "March 2025 - April 2026",
     location: "Remote",
     description: (
       <>
@@ -49,7 +49,7 @@ export const Experience = () => {
 
   return (
     <section id="experience" className="py-24 md:py-32 bg-slate-50/50 dark:bg-black/20">
-      <div className="container mx-auto px-4 md:px-8 max-w-5xl">
+      <div className="container mx-auto px-4 md:px-8 max-w-7xl">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}

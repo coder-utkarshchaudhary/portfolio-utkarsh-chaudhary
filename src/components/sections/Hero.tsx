@@ -11,11 +11,9 @@ import Image from "next/image";
 import Link from "next/link";
 
 const subtitles = [
-  "AI Engineer",
-  "Applied Scientist",
-  "Quant Research Enthusiast",
-  "Reinforcement Learning Researcher",
-  "Builder of Intelligent Systems",
+  "Applied Scientist and AI-ML Engineer",
+  "Engineering AI applications that impact at scale",
+  "Developing at the intersection of product and research",
 ];
 
 export const Hero = () => {
@@ -45,7 +43,7 @@ export const Hero = () => {
                   initial={{ opacity: 0, scale: 0.8 }}
                   animate={{ opacity: 1, scale: 1 }}
                   transition={{ delay: 0.2 }}
-                  className="inline-flex items-center rounded-full border border-white/10 bg-white/5 px-3 py-1 text-sm font-medium backdrop-blur-md dark:bg-white/10"
+                  className="inline-flex items-center rounded-full border border-white/10 bg-white/5 px-3 py-1 text-sm font-medium backdrop-blur-md dark:bg-white/10 text-yellow-500"
                 >
                   <span className="flex h-2 w-2 rounded-full bg-yellow-500 mr-2 animate-pulse"></span>
                   Busy at Amazon
@@ -105,15 +103,11 @@ export const Hero = () => {
               
               <div className="relative w-72 h-96 md:w-[400px] md:h-[500px] rounded-2xl overflow-hidden border border-white/20 shadow-2xl backdrop-blur-sm group">
                 <div className="absolute inset-0 bg-gradient-to-br from-primary/10 to-transparent z-10 pointer-events-none"></div>
-                {/* Fallback pattern in case image is missing */}
-                <div className="absolute inset-0 bg-slate-200 dark:bg-zinc-800 flex items-center justify-center">
-                  <span className="text-slate-400 dark:text-zinc-500 font-mono text-sm tracking-widest uppercase">System Online</span>
-                </div>
                 {/* User will place profile.jpg in public folder */}
                 <img
                   src="/profile.jpg"
                   alt="Utkarsh Chaudhary"
-                  className="relative z-0 object-cover w-full h-full grayscale group-hover:grayscale-0 transition-all duration-700 opacity-90 group-hover:opacity-100 scale-105 group-hover:scale-100"
+                  className="relative z-0 object-cover w-full h-full"
                   onError={(e) => {
                     (e.target as HTMLImageElement).style.display = 'none';
                   }}
