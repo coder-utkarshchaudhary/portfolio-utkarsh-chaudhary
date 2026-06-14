@@ -81,7 +81,7 @@ export const Awards = () => {
 
   return (
     <section id="awards" className="py-24 md:py-32 bg-slate-50/50 dark:bg-black/20 overflow-hidden">
-      <div className="container mx-auto px-4 md:px-8 max-w-7xl mb-12">
+      <div className="mx-auto px-4 md:px-8 max-w-[90vw] mb-12">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}

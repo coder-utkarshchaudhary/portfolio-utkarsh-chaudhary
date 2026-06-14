@@ -43,17 +43,17 @@ export const Navbar = () => {
           : "bg-transparent"
       )}
     >
-      <div className="container mx-auto px-4 md:px-8">
-        <div className="flex h-16 md:h-20 items-center justify-between">
+      <div className="mx-auto px-4 md:px-8 max-w-[90vw]">
+        <div className="flex h-16 md:h-20 items-center">
           <Link
             href="#"
-            className="text-xl font-bold tracking-tight hover:opacity-80 transition-opacity"
+            className="text-xl font-bold tracking-tight hover:opacity-80 transition-opacity flex-1"
           >
             UC<span className="text-primary">.</span>
           </Link>
 
           {/* Desktop Nav */}
-          <nav className="hidden md:flex items-center gap-8">
+          <nav className="hidden md:flex items-center gap-8 flex-none">
             {navLinks.map((link) => (
               <Link
                 key={link.name}
@@ -65,7 +65,7 @@ export const Navbar = () => {
             ))}
           </nav>
 
-          <div className="hidden md:flex items-center gap-4">
+          <div className="hidden md:flex items-center gap-4 flex-1 justify-end">
             <Button variant="ghost" size="icon" onClick={toggleTheme}>
               {mounted && theme === "dark" ? (
                 <Sun className="h-5 w-5" />

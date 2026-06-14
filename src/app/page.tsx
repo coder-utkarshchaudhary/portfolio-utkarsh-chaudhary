@@ -18,8 +18,8 @@ export default function Home() {
         <About />
         <Experience />
         <Projects />
-        <Expertise />
         <Research />
+        <Expertise />
         <Awards />
         <Contact />
       </main>

@@ -4,6 +4,7 @@ import React from "react";
 import { motion } from "framer-motion";
 import { ArrowRight, Mail } from "lucide-react";
 import { FaGithub, FaLinkedin } from "react-icons/fa6";
+import { SiLeetcode, SiCodeforces, SiKaggle } from "react-icons/si";
 import { buttonVariants } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { AuroraBackground } from "@/components/effects/aurora-background";
@@ -29,7 +30,7 @@ export const Hero = () => {
   return (
     <section id="hero" className="relative w-full overflow-hidden">
       <AuroraBackground className="px-4 md:px-8">
-        <div className="container mx-auto max-w-7xl pt-24 md:pt-32">
+        <div className="mx-auto max-w-[90vw] pt-24 md:pt-32">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center min-h-[70vh]">
             {/* Left Side: Content */}
             <motion.div
@@ -49,7 +50,7 @@ export const Hero = () => {
                   Busy at Amazon
                 </motion.div>
                 <h1 className="text-5xl md:text-7xl font-bold tracking-tight text-slate-900 dark:text-white">
-                  Utkarsh <br className="hidden md:block" />
+                  Hi. I am Utkarsh <br className="hidden md:block" />
                   <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-orange-300">
                     Chaudhary
                   </span>
@@ -77,16 +78,25 @@ export const Hero = () => {
                 <Link href="#projects" className={cn(buttonVariants({ variant: "default", size: "lg" }), "rounded-full font-semibold shadow-lg shadow-primary/25")}>
                   View My Work <ArrowRight className="ml-2 h-4 w-4" />
                 </Link>
-                
-                <div className="flex items-center gap-2 ml-4">
+
+                <div className="flex items-center gap-2">
                   <Link href="https://github.com/coder-utkarshchaudhary" target="_blank" className="p-2 rounded-full bg-slate-100 dark:bg-white/5 hover:bg-slate-200 dark:hover:bg-white/10 transition-colors">
-                    <FaGithub className="h-5 w-5" />
+                    <FaGithub className="h-5 w-5 text-black dark:text-white" />
                   </Link>
                   <Link href="https://www.linkedin.com/in/utkarsh-chaudhary-732391239/" target="_blank" className="p-2 rounded-full bg-slate-100 dark:bg-white/5 hover:bg-slate-200 dark:hover:bg-white/10 transition-colors">
-                    <FaLinkedin className="h-5 w-5" />
+                    <FaLinkedin className="h-5 w-5 text-black dark:text-white" />
                   </Link>
-                  <Link href="mailto:your.email@example.com" className="p-2 rounded-full bg-slate-100 dark:bg-white/5 hover:bg-slate-200 dark:hover:bg-white/10 transition-colors">
-                    <Mail className="h-5 w-5" />
+                  <Link href="mailto:chaudharyut007@gmail.com" className="p-2 rounded-full bg-slate-100 dark:bg-white/5 hover:bg-slate-200 dark:hover:bg-white/10 transition-colors">
+                    <Mail className="h-5 w-5 text-black dark:text-white" />
+                  </Link>
+                  <Link href="https://leetcode.com/u/utkarshC2005/" target="_blank" className="p-2 rounded-full bg-slate-100 dark:bg-white/5 hover:bg-slate-200 dark:hover:bg-white/10 transition-colors">
+                    <SiLeetcode className="h-5 w-5 text-black dark:text-white" />
+                  </Link>
+                  <Link href="https://codeforces.com/profile/ballpointpen" target="_blank" className="p-2 rounded-full bg-slate-100 dark:bg-white/5 hover:bg-slate-200 dark:hover:bg-white/10 transition-colors">
+                    <SiCodeforces className="h-5 w-5 text-black dark:text-white" />
+                  </Link>
+                  <Link href="https://www.kaggle.com/utkarshchaudharycse" target="_blank" className="p-2 rounded-full bg-slate-100 dark:bg-white/5 hover:bg-slate-200 dark:hover:bg-white/10 transition-colors">
+                    <SiKaggle className="h-5 w-5 text-black dark:text-white" />
                   </Link>
                 </div>
               </div>

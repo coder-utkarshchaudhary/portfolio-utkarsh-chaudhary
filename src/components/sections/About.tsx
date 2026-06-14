@@ -9,7 +9,7 @@ import Link from "next/link";
 export const About = () => {
   return (
     <section id="about" className="py-24 md:py-32 relative">
-      <div className="container mx-auto px-4 md:px-8 max-w-7xl">
+      <div className="mx-auto px-4 md:px-8 max-w-[90vw]">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -29,7 +29,7 @@ export const About = () => {
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              className="prose prose-lg dark:prose-invert"
+              className="space-y-6"
             >
               <p className="text-lg md:text-xl leading-relaxed text-muted-foreground">
                 I am an AI Engineer and Applied Scientist passionate about building
@@ -37,11 +37,10 @@ export const About = () => {
                 complex mathematical models and translating them into scalable,
                 production-ready applications.
               </p>
-              <br></br>
               <p className="text-lg leading-relaxed text-muted-foreground">
-                Currently, my core focus revolves around algorithmic trading, 
-                optimizing reinforcement learning pipelines, and multimodal 
-                agents. I am actively building PatternProof, an agentic system for detection and auiting of Dark Patterns as per the DPDP and CCPA Guidelines 2023.<br></br>{" "}
+                Currently, my core focus revolves around algorithmic trading,
+                optimizing reinforcement learning pipelines, and multimodal
+                agents. I am actively building PatternProof, an agentic system for detection and auditing of Dark Patterns as per the DPDP and CCPA Guidelines 2023.{" "}
                 <Link
                   href="https://github.com/coder-utkarshchaudhary/patternproof-mvp"
                   target="_blank"
@@ -50,10 +49,9 @@ export const About = () => {
                   Check here <ExternalLink className="ml-1 h-4 w-4" />
                 </Link>
               </p>
-              <br></br>
               <p className="text-lg leading-relaxed text-muted-foreground">
-                My philosophy is simple: bridge the gap between state-of-the-art 
-                research and practical engineering. Whether it's fine-tuning LLMs 
+                My philosophy is simple: bridge the gap between state-of-the-art
+                research and practical engineering. Whether it&apos;s fine-tuning LLMs
                 or designing custom architectures, I aim for elegance and efficiency.
               </p>
             </motion.div>
