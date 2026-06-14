@@ -303,10 +303,17 @@ export const awards = [
   },
   {
     title: "LeetCode Knight",
-    competition: "Max Rating: 1960",
-    project: "Top 3.11%",
+    competition: "Max Rating: 1995",
+    project: "Top 2.64%",
     icon: Star as IconRef,
     iconClass: "w-8 h-8 text-purple-500",
+  },
+  {
+    title: "Codeforces Pupil",
+    competition: "Max Rating: 1271",
+    project: "Targetting 2100+ Master",
+    icon: Star as IconRef,
+    iconClass: "w-8 h-8 text-green-500",
   },
 ];
 
