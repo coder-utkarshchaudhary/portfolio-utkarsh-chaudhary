@@ -27,7 +27,7 @@ type IconRef = ComponentType<any>;
 export const hero = {
   greeting: "Hi. I am Utkarsh",
   surname: "Chaudhary",
-  statusLabel: "Busy at Amazon",
+  statusLabel: "Applied Scientist Intern at Amazon",
   sublines: [
     "Applied Scientist and AI-ML Engineer",
     "Engineering AI applications that impact at scale",
