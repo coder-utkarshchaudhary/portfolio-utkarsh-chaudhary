@@ -4,58 +4,7 @@ import React from "react";
 import { motion } from "framer-motion";
 import { FaGithub } from "react-icons/fa6";
 import Link from "next/link";
-
-const projects = [
-  {
-    title: "Outsource AI",
-    description:
-      "An autonomous agentic AI powered virtual marketing department that runs in the cloud and manages all marketing needs for a growing business. Focus on the product while Outsource focuses on bringing it to your users. Outsource plans, executes and analyses campaigns across platforms to ensure a robust and always improving marketing team that you can trust.",
-    tags: ["PydanticAI", "Ollama", "Gemini", "FastAPI", "Redis", "PlayWright", "Supabase", "Next.js"],
-    github: "https://github.com/coder-utkarshchaudhary/outsource-ai-backend",
-  },
-  {
-    title: "GTM Strategy Optimiser",
-    description:
-      "An RL environment that simulates Go-To-Market (GTM) strategy optimization for product launches. Agents learn to allocate marketing budgets, target customer segments, craft messaging, run experiments, and adjust pricing to maximize revenue under uncertainty.",
-    tags: ["GPT", "OpenEnv", "FastAPI", "HuggingFace", "Docker"],
-    github: "https://github.com/coder-utkarshchaudhary/gtm-strategy-optimiser",
-  },
-  {
-    title: "Pattern Proof",
-    description:
-      "An automated dark-pattern audit platform that analyzes websites against the Mathur Taxonomy using static analysis, dynamic exploration, state-transition reasoning, network inspection, and evidence-backed reporting.",
-    tags: ["PydanticAI", "Ollama", "Claude", "Ultralytics YOLO", "FastAPI", "Redis", "Kafka", "PlayWright", "BeautifulSoap", "Supabase", "Docker", "Docker-Compose"],
-    github: "https://github.com/coder-utkarshchaudhary/pattern-proof",
-  },
-  {
-    title: "VORTEX",
-    description:
-      "AI powered operational management system for ITBP to enhance national security via intelligent border surveillance, patrolling, threat detection and optimised AI-human communication via detailed report generation.",
-    tags: ["Pytorch", "Pix2Pix Upsample GANs", "VAEs", "Ultralytics YOLO", "Optical Flow", "Ant Colony Optimisation", "Aerial Imaging"],
-    github: "https://github.com/coder-utkarshchaudhary/VORTEX",
-  },
-  {
-    title: "AdWise",
-    description:
-      "Customised implementation of Fine Grained Adaptive Bidding with Twin Delayed Deep Deterministic policy to maximise RoI for Demand Side Platforms. Developed an RL powered solution with heavy compute constraints like 5ms time and 512KB space.",
-    tags: ["Reinforcement Learning", "Deep-Q RL", "Systems Engineering", "GBMs", "XGBoost", "Random Forests", "Feature Engineering"],
-    github: "https://github.com/coder-utkarshchaudhary/An-RL-powered-optimisation-of-RTB-systems",
-  },
-  {
-    title: "LunarSpectra",
-    description:
-      "A CNN and Variational Deep Embeddings ensemble powered system for mineral detection and identification on the lunar surface using hyperspectral images captured by ISRO's Chandrayaan-2 IIRS camera. Processes the relation between wavelength vs reflectance spectra across 256 channels and produces a 98% accurate mineral identity.",
-    tags: ["Pytorch", "CNN", "VAEs", "Hyperspectral Images", "Astronomy"],
-    github: "https://github.com/coder-utkarshchaudhary/LunarSpectra-Mineral-Clusters-and-Composition-Mapper",
-  },
-  {
-    title: "CheckMeUp",
-    description: "A token based appointment system for Indian clinics.",
-    tags: ["Software Engineering"],
-    github: "https://github.com/coder-utkarshchaudhary/checkmeup",
-    wip: true,
-  },
-];
+import { projects } from "@/data/portfolio";
 
 export const Projects = () => {
   return (
@@ -110,6 +59,7 @@ export const Projects = () => {
                   <Link
                     href={project.github}
                     target="_blank"
+                    rel="noopener noreferrer"
                     className="p-2 bg-secondary rounded-full hover:bg-primary/20 hover:text-primary transition-colors shrink-0 ml-2"
                   >
                     <FaGithub className="w-5 h-5" />

@@ -10,6 +10,7 @@ import { Label } from "@/components/ui/label";
 import { Mail, Send, FileText, MapPin } from "lucide-react";
 import { FaGithub, FaLinkedin } from "react-icons/fa6";
 import Link from "next/link";
+import { contact } from "@/data/portfolio";
 
 export const Contact = () => {
   return (
@@ -38,23 +39,20 @@ export const Contact = () => {
             <div>
               <div className="inline-flex items-center rounded-full border border-white/10 bg-white/5 px-3 py-1 text-sm font-medium backdrop-blur-md dark:bg-white/10 mb-6">
                 <span className="flex h-2 w-2 rounded-full bg-yellow-500 mr-2 animate-pulse"></span>
-                Busy
+                {contact.statusLabel}
               </div>
-              <h3 className="text-3xl md:text-4xl font-bold mb-4">Let's build something extraordinary.</h3>
-              <p className="text-lg text-muted-foreground leading-relaxed">
-                Open to future full-time and freelance opportunities in AI/ML engineering. 
-                Whether you have a question or just want to say hi, I'll try my best to get back to you!
-              </p>
+              <h3 className="text-3xl md:text-4xl font-bold mb-4">{contact.headline}</h3>
+              <p className="text-lg text-muted-foreground leading-relaxed">{contact.blurb}</p>
             </div>
 
             <div className="space-y-6">
-              <a href="mailto:chaudharyut007@gmail.com" className="flex items-center gap-4 group">
+              <a href={`mailto:${contact.email}`} className="flex items-center gap-4 group">
                 <div className="p-4 bg-secondary group-hover:bg-primary/20 rounded-2xl transition-colors duration-300">
                   <Mail className="w-6 h-6 text-foreground group-hover:text-primary transition-colors" />
                 </div>
                 <div>
                   <p className="text-sm text-muted-foreground font-medium">Email</p>
-                  <p className="text-lg font-semibold group-hover:text-primary transition-colors">chaudharyut007@gmail.com</p>
+                  <p className="text-lg font-semibold group-hover:text-primary transition-colors">{contact.email}</p>
                 </div>
               </a>
 
@@ -64,7 +62,7 @@ export const Contact = () => {
                 </div>
                 <div>
                   <p className="text-sm text-muted-foreground font-medium">Location</p>
-                  <p className="text-lg font-semibold">Rohini, Delhi, India</p>
+                  <p className="text-lg font-semibold">{contact.location}</p>
                 </div>
               </div>
             </div>
@@ -101,9 +99,9 @@ export const Contact = () => {
                 </div>
                 <div className="space-y-2">
                   <Label htmlFor="message" className="text-foreground">Message</Label>
-                  <Textarea 
-                    id="message" 
-                    placeholder="Tell me about your project..." 
+                  <Textarea
+                    id="message"
+                    placeholder="Tell me about your project..."
                     className="min-h-[150px] bg-background/50 border-white/10 dark:border-white/5 focus-visible:ring-primary resize-none"
                   />
                 </div>

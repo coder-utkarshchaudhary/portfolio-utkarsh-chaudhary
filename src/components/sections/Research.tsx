@@ -3,59 +3,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { GlassCard } from "@/components/effects/glass-card";
-import { Network, Atom, Eye, Box } from "lucide-react";
-
-const researchTopics = [
-  {
-    title: "Reinforcement Learning",
-    description: "Exploring sample-efficient algorithms, offline RL, and multi-agent coordination for complex environments.",
-    icon: <Network className="w-8 h-8" />,
-    color: "from-orange-500 to-amber-500",
-  },
-  {
-    title: "Diffusion Models",
-    description: "Investigating controllable generation, latent space optimization, and accelerating inference for generative AI.",
-    icon: <Atom className="w-8 h-8" />,
-    color: "from-blue-500 to-cyan-500",
-  },
-  {
-    title: "Computer Vision",
-    description: "Developing robust architectures for object detection, segmentation, and feature extraction in resource-constrained settings.",
-    icon: <Eye className="w-8 h-8" />,
-    color: "from-indigo-500 to-blue-500",
-  },
-  {
-    title: "3D Vision",
-    description: "Researching Neural Radiance Fields (NeRFs) and 3D Gaussian Splatting for high-fidelity spatial reconstruction.",
-    icon: <Box className="w-8 h-8" />,
-    color: "from-fuchsia-500 to-purple-500",
-  },
-];
-
-const currentResearch = [
-  {
-    title: "Diffusion Purification of Hyperspectral Images using a Physics-Informed VAE",
-    bullets: [
-      "Targets scientific hallucinations and sensor artifacts in hyperspectral astronomical data, specifically within the Chandrayaan-2 IIRS dataset.",
-      "Introduces a dual-stream Physics-Informed Variational Autoencoder (PI-VAE) that structurally decouples spatial and spectral streams to preserve data integrity.",
-      "Pairs the custom PI-VAE with Latent Diffusion Models to project corrupted sensor data back onto valid, physically sound spectral manifolds.",
-      "Acts as an advanced denoising mechanism to correct saturation errors in lunar spectroscopy via diffusion purification.",
-    ],
-    tags: ["Diffusion Models", "VAE", "Hyperspectral Images"],
-    color: "from-blue-500 to-cyan-500",
-  },
-  {
-    title: "SmolLDM — Distilled from SoTA zero-1-to-3 for Efficient Self-Supervised 3D Scene Composition",
-    bullets: [
-      "Addresses compute and VRAM bottlenecks in single-image 3D generation by engineering a highly compressed, efficient Latent Diffusion Model.",
-      "Distills a frozen teacher model using synthetic datasets and benchmarks aggressively against larger models like Zero-1-to-3.",
-      "Integrates Latent Consistency Models into the pipeline to drastically reduce required inference steps, facilitating rapid 3D geometry hallucination.",
-      "Plans constrained voxel fields and provable manifold isometry to guarantee robust out-of-distribution generalization.",
-    ],
-    tags: ["Diffusion Models", "Teacher-Student Distillation", "3D Vision"],
-    color: "from-fuchsia-500 to-purple-500",
-  },
-];
+import { researchTopics, currentResearch } from "@/data/portfolio";
 
 export const Research = () => {
   return (
@@ -83,28 +31,31 @@ export const Research = () => {
 
         {/* 4 topic cards in a single row */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-20">
-          {researchTopics.map((topic, index) => (
-            <motion.div
-              key={topic.title}
-              initial={{ opacity: 0, scale: 0.9 }}
-              whileInView={{ opacity: 1, scale: 1 }}
-              viewport={{ once: true, margin: "-50px" }}
-              transition={{ duration: 0.5, delay: index * 0.1 }}
-            >
-              <GlassCard className="h-full group">
-                <div className="relative mb-6">
-                  <div className={`absolute inset-0 bg-gradient-to-br ${topic.color} blur-[20px] opacity-20 group-hover:opacity-40 transition-opacity duration-500 rounded-full`}></div>
-                  <div className={`relative inline-flex p-4 rounded-2xl bg-gradient-to-br ${topic.color} text-white shadow-lg`}>
-                    {topic.icon}
+          {researchTopics.map((topic, index) => {
+            const Icon = topic.icon;
+            return (
+              <motion.div
+                key={topic.title}
+                initial={{ opacity: 0, scale: 0.9 }}
+                whileInView={{ opacity: 1, scale: 1 }}
+                viewport={{ once: true, margin: "-50px" }}
+                transition={{ duration: 0.5, delay: index * 0.1 }}
+              >
+                <GlassCard className="h-full group">
+                  <div className="relative mb-6">
+                    <div className={`absolute inset-0 bg-gradient-to-br ${topic.color} blur-[20px] opacity-20 group-hover:opacity-40 transition-opacity duration-500 rounded-full`}></div>
+                    <div className={`relative inline-flex p-4 rounded-2xl bg-gradient-to-br ${topic.color} text-white shadow-lg`}>
+                      <Icon className={topic.iconClass} />
+                    </div>
                   </div>
-                </div>
-                <h3 className="text-xl font-bold mb-3">{topic.title}</h3>
-                <p className="text-muted-foreground text-sm leading-relaxed">
-                  {topic.description}
-                </p>
-              </GlassCard>
-            </motion.div>
-          ))}
+                  <h3 className="text-xl font-bold mb-3">{topic.title}</h3>
+                  <p className="text-muted-foreground text-sm leading-relaxed">
+                    {topic.description}
+                  </p>
+                </GlassCard>
+              </motion.div>
+            );
+          })}
         </div>
 
         {/* Current Research Projects */}
@@ -130,22 +81,21 @@ export const Research = () => {
               transition={{ duration: 0.5, delay: index * 0.15 }}
               className="group relative overflow-hidden rounded-2xl bg-white dark:bg-zinc-900 border border-border shadow-sm hover:shadow-xl hover:border-primary/30 transition-all duration-500"
             >
+              {/* Subtle gradient fill on hover */}
               <div className="absolute inset-0 bg-gradient-to-br from-primary/5 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"></div>
+              {/* Spinning conic-gradient glow border on hover */}
               <div className="absolute inset-0 p-[1px] rounded-2xl overflow-hidden opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none">
                 <div className="absolute inset-[-100%] animate-[spin_4s_linear_infinite] bg-[conic-gradient(from_90deg_at_50%_50%,rgba(255,122,0,0)_0%,rgba(255,122,0,0.5)_50%,rgba(255,122,0,0)_100%)]"></div>
               </div>
 
               <div className="relative p-8 z-10 bg-white/90 dark:bg-zinc-900/90 backdrop-blur-3xl m-[1px] rounded-[15px]">
-                <div className={`inline-flex p-3 rounded-xl bg-gradient-to-br ${project.color} text-white shadow-lg mb-5`}>
-                  <Atom className="w-6 h-6" />
-                </div>
+                {/* Title — larger, no icon */}
+                <h4 className="text-2xl font-bold text-primary mb-5 leading-snug">{project.title}</h4>
 
-                <h4 className="text-lg font-bold text-primary mb-4">{project.title}</h4>
-
-                <ul className="space-y-2 mb-6">
+                <ul className="space-y-3 mb-6">
                   {project.bullets.map((bullet, bi) => (
-                    <li key={bi} className="flex gap-3 text-sm text-muted-foreground leading-relaxed">
-                      <span className="mt-[6px] h-1.5 w-1.5 shrink-0 rounded-full bg-primary"></span>
+                    <li key={bi} className="flex gap-3 text-base text-muted-foreground leading-relaxed">
+                      <span className="mt-[7px] h-2 w-2 shrink-0 rounded-full bg-primary"></span>
                       <span>{bullet}</span>
                     </li>
                   ))}

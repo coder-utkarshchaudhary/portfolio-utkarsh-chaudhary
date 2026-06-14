@@ -55,6 +55,7 @@
   --animate-marquee: marquee 25s linear infinite;
   --animate-marquee-vertical: marquee-vertical 25s linear infinite;
   --animate-pulse-slow: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  --animate-cursor-blink: cursor-blink 0.8s step-end infinite;
 }
 
 @keyframes aurora {
@@ -74,6 +75,11 @@
 @keyframes marquee-vertical {
   0% { transform: translateY(0%); }
   100% { transform: translateY(-100%); }
+}
+
+@keyframes cursor-blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
 }
 
 :root {
