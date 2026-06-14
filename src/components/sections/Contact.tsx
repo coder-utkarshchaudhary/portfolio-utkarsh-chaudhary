@@ -1,18 +1,50 @@
 "use client";
 
-import React from "react";
+import React, { useState } from "react";
 import { motion } from "framer-motion";
 import { GlassCard } from "@/components/effects/glass-card";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
-import { Mail, Send, FileText, MapPin } from "lucide-react";
+import { Mail, Send, FileText, MapPin, CheckCircle, AlertCircle, Loader2 } from "lucide-react";
 import { FaGithub, FaLinkedin } from "react-icons/fa6";
 import Link from "next/link";
 import { contact } from "@/data/portfolio";
 
+type Status = "idle" | "loading" | "success" | "error";
+
 export const Contact = () => {
+  const [name, setName] = useState("");
+  const [email, setEmail] = useState("");
+  const [message, setMessage] = useState("");
+  const [status, setStatus] = useState<Status>("idle");
+
+  const handleSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setStatus("loading");
+
+    try {
+      const res = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ name, email, message }),
+      });
+
+      if (!res.ok) {
+        setStatus("error");
+        return;
+      }
+
+      setStatus("success");
+      setName("");
+      setEmail("");
+      setMessage("");
+    } catch {
+      setStatus("error");
+    }
+  };
+
   return (
     <section id="contact" className="py-24 md:py-32 relative">
       <div className="mx-auto px-4 md:px-8 max-w-[90vw]">
@@ -88,27 +120,79 @@ export const Contact = () => {
             transition={{ delay: 0.2 }}
           >
             <GlassCard className="p-8 md:p-10">
-              <form className="space-y-6" onSubmit={(e) => e.preventDefault()}>
-                <div className="space-y-2">
-                  <Label htmlFor="name" className="text-foreground">Name</Label>
-                  <Input id="name" placeholder="John Doe" className="bg-background/50 border-white/10 dark:border-white/5 focus-visible:ring-primary h-12" />
+              {status === "success" ? (
+                <div className="flex flex-col items-center justify-center gap-4 py-12 text-center">
+                  <CheckCircle className="w-14 h-14 text-green-500" />
+                  <h4 className="text-2xl font-bold">Message Sent!</h4>
+                  <p className="text-muted-foreground">Thanks for reaching out. I&apos;ll get back to you soon.</p>
+                  <Button variant="outline" onClick={() => setStatus("idle")} className="mt-4">
+                    Send Another
+                  </Button>
                 </div>
-                <div className="space-y-2">
-                  <Label htmlFor="email" className="text-foreground">Email</Label>
-                  <Input id="email" type="email" placeholder="john@example.com" className="bg-background/50 border-white/10 dark:border-white/5 focus-visible:ring-primary h-12" />
-                </div>
-                <div className="space-y-2">
-                  <Label htmlFor="message" className="text-foreground">Message</Label>
-                  <Textarea
-                    id="message"
-                    placeholder="Tell me about your project..."
-                    className="min-h-[150px] bg-background/50 border-white/10 dark:border-white/5 focus-visible:ring-primary resize-none"
-                  />
-                </div>
-                <Button className="w-full h-12 text-lg font-semibold shadow-lg shadow-primary/20" size="lg">
-                  Send Message <Send className="ml-2 w-5 h-5" />
-                </Button>
-              </form>
+              ) : (
+                <form className="space-y-6" onSubmit={handleSubmit}>
+                  {status === "error" && (
+                    <div className="flex items-center gap-3 rounded-lg border border-red-500/30 bg-red-500/10 px-4 py-3 text-sm text-red-500">
+                      <AlertCircle className="w-4 h-4 shrink-0" />
+                      Something went wrong. Please try again or email me directly.
+                    </div>
+                  )}
+
+                  <div className="space-y-2">
+                    <Label htmlFor="name" className="text-foreground">Name</Label>
+                    <Input
+                      id="name"
+                      placeholder="John Doe"
+                      value={name}
+                      onChange={(e) => setName(e.target.value)}
+                      required
+                      disabled={status === "loading"}
+                      className="bg-background/50 border-white/10 dark:border-white/5 focus-visible:ring-primary h-12"
+                    />
+                  </div>
+                  <div className="space-y-2">
+                    <Label htmlFor="email" className="text-foreground">Email</Label>
+                    <Input
+                      id="email"
+                      type="email"
+                      placeholder="john@example.com"
+                      value={email}
+                      onChange={(e) => setEmail(e.target.value)}
+                      required
+                      disabled={status === "loading"}
+                      className="bg-background/50 border-white/10 dark:border-white/5 focus-visible:ring-primary h-12"
+                    />
+                  </div>
+                  <div className="space-y-2">
+                    <Label htmlFor="message" className="text-foreground">Message</Label>
+                    <Textarea
+                      id="message"
+                      placeholder="Tell me about your project..."
+                      value={message}
+                      onChange={(e) => setMessage(e.target.value)}
+                      required
+                      disabled={status === "loading"}
+                      className="min-h-[150px] bg-background/50 border-white/10 dark:border-white/5 focus-visible:ring-primary resize-none"
+                    />
+                  </div>
+                  <Button
+                    type="submit"
+                    disabled={status === "loading"}
+                    className="w-full h-12 text-lg font-semibold shadow-lg shadow-primary/20"
+                    size="lg"
+                  >
+                    {status === "loading" ? (
+                      <>
+                        <Loader2 className="mr-2 w-5 h-5 animate-spin" /> Sending…
+                      </>
+                    ) : (
+                      <>
+                        Send Message <Send className="ml-2 w-5 h-5" />
+                      </>
+                    )}
+                  </Button>
+                </form>
+              )}
             </GlassCard>
           </motion.div>
         </div>
