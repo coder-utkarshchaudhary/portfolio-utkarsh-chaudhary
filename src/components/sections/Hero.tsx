@@ -105,7 +105,7 @@ export const Hero = () => {
                 <div className="absolute inset-0 bg-gradient-to-br from-primary/10 to-transparent z-10 pointer-events-none"></div>
                 {/* User will place profile.jpg in public folder */}
                 <img
-                  src="/profile.jpg"
+                  src="/ghibli pfp.jpeg"
                   alt="Utkarsh Chaudhary"
                   className="relative z-0 object-cover w-full h-full"
                   onError={(e) => {

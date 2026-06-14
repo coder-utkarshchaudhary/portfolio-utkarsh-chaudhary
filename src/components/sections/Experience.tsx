@@ -13,11 +13,15 @@ const experiences = [
     location: "Remote",
     description: (
       <>
-        Designed and implemented an intelligent travel recommendation engine leveraging{" "}
+        <ul>
+          <li>Engineered a GPU-Pytorch based producer-consumer pipeline for real-time soccer analysis for NHK Japan. Achieved <span className="font-bold text-primary">22 FPS output</span> with <span className="font-bold text-primary">98%</span> player-ball detection accuracy, processing <span className="font-bold text-primary">50,000+ frames</span>. Scaled the API to 20,000 concurrent users.</li>
+        {/* Designed and implemented an intelligent travel recommendation engine leveraging{" "}
         <span className="font-bold text-primary">Large Language Models (LLMs)</span> and{" "}
-        <span className="font-bold text-primary">Retrieval-Augmented Generation (RAG)</span>. 
-        Engineered scalable backend microservices reducing response latency by <span className="font-bold text-primary">40%</span>. 
+        <span className="font-bold text-primary">Retrieval-Augmented Generation (RAG)</span>.  */}
+        <br></br>
+        <li>Designed a VLM driven poster generation workflow with IP-safe masking and critic-actor workflows for DMM-CCG Japan. Reduced <span className="font-bold text-primary">IP violation edits to less than 0.5% of image area</span>, boosted layout generation aesthetic by 40% compared to existing automations. <span className="font-bold text-primary">Reduced manual work by 90%.</span></li> 
         Integrated vector databases for semantic search capabilities across thousands of global destinations.
+        </ul>
       </>
     ),
   },

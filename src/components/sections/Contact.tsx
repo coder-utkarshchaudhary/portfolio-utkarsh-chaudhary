@@ -48,13 +48,13 @@ export const Contact = () => {
             </div>
 
             <div className="space-y-6">
-              <a href="mailto:your.email@example.com" className="flex items-center gap-4 group">
+              <a href="mailto:chaudharyut007@gmail.com" className="flex items-center gap-4 group">
                 <div className="p-4 bg-secondary group-hover:bg-primary/20 rounded-2xl transition-colors duration-300">
                   <Mail className="w-6 h-6 text-foreground group-hover:text-primary transition-colors" />
                 </div>
                 <div>
                   <p className="text-sm text-muted-foreground font-medium">Email</p>
-                  <p className="text-lg font-semibold group-hover:text-primary transition-colors">your.email@example.com</p>
+                  <p className="text-lg font-semibold group-hover:text-primary transition-colors">chaudharyut007@gmail.com</p>
                 </div>
               </a>
 
@@ -64,7 +64,7 @@ export const Contact = () => {
                 </div>
                 <div>
                   <p className="text-sm text-muted-foreground font-medium">Location</p>
-                  <p className="text-lg font-semibold">Delhi, India</p>
+                  <p className="text-lg font-semibold">Rohini, Delhi, India</p>
                 </div>
               </div>
             </div>
