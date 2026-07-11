@@ -1,0 +1,40 @@
+The changes looks good. Implement the following follow-up changes now:
+1. Hero Section:
+- The social buttons looks clumped together. Move the div of these buttons below the "View My Work" button
+- Arrange the buttons in the order -> Github, LinkedIn, Leetcode, Codeforces, Kaggle, Email.
+- The width of the section is not constant (chnages with width of subline) and less than the other sections. Fix the width and make it similar to other sections.
+- Make the transition between sublines smoother and add the cursor writing effect.
+
+2. Professional Experience:
+- Move the center line to left and arrange cards in a single column fashion.
+- Currently only the number is highlighted. Also highlight some corresponding text in orange to serve impact better. The highlights look isloated right now.
+
+3. Projects:
+- Update the content for CheckMeUp
+	Description: A token based appointment system for Indian clinics with admin dashbords, emergency case broadcast and token rescheduling, doctor availability checking, repeated appointments etc. CheckMeUp frees the minds of doctors from administrative hassle so that they can focus on saving lives. TO BE DEVELOPED INTO A COMPLETE PATIENT MANAGEMENT SYSTEM with record, prescription, diagnosis and prognosis management.
+	Tags: Software Engineering, Real Time systems, Whatsapp API, Telegram API, FastAPI, Supabase, Redis, Next.js
+
+4. Research section:
+- In the cards under current research, remove the icon from the card and increase the size of the project name. Increase the font size of points as well.
+- Update the content in the cards as well
+### **Diffusion Purification of Hyperspectral Images using a specialised physics informed VAE**
+* This approach targets the resolution of scientific hallucinations and sensor artifacts in hyperspectral astronomical data, specifically within the Chandrayaan-2 IIRS dataset.
+* It introduces a dual-stream Physics-Informed Variational Autoencoder that structurally decouples spatial and spectral streams to preserve data integrity.
+* The custom PI-VAE is paired with Latent Diffusion Models to mathematically project corrupted sensor data back onto valid, physically sound spectral manifolds. By leveraging diffusion purification, the system acts as an advanced, structurally novel denoising mechanism to correct saturation errors in lunar spectroscopy.
+* Tags -> Diffusion Models, VAE, Hyperspectral Images
+
+### **SmolLDM - Distilled from SoTA zero-1-to-3 for efficient self-supervised learning and inference for 3D Scene Composition**
+* This architecture addresses compute and VRAM bottlenecks in single-image 3D generation by engineering a highly compressed, efficient Latent Diffusion Model.
+* The core training strategy involves distilling a frozen teacher model using synthetic datasets and aggressively benchmarking against models like Zero-1-to-3.
+* It integrates Latent Consistency Models into the pipeline to drastically reduce the required inference steps, facilitating rapid 3D geometry hallucination. Advanced planned upgrades include incorporating constrained voxel fields and provable manifold isometry to guarantee robust out-of-distribution generalization.
+* Tags -> Diffusion Models, Teacher-student distillation, 3D Vision
+
+5. Footer:
+- Remove Quant Research Enthusiast
+- Center the Name. Change the subline to Applied AI Scientist and Backend Engineer
+
+Additional Requests:
+A lot of information will be repeatedly changed. Hence create a separate .txt or .ts file where I can update the information and it'll be updated across the website and I don't have to find specific text in the codebase.
+
+# INSTRUCTIONS:
+Critique and question me until you and I are 95% on the same page of what is to be implemented.

@@ -82,6 +82,16 @@ export const about = {
 
 export const experiences = [
   {
+    role: "Applied Science Intern",
+    company: "Amazon",
+    type: "Internship",
+    date: "July 2026 – December 2026",
+    location: "On Site · Gurugram, Haryana, India",
+    bullets: [
+      "Developing a [[mechanistic interpretability]] and [[mechanism discovery engine]] for Amazon Pay - Lendings models which serve a bifocal purpose of diagnostic tool along with a stepping stone to foundational payments model."
+    ],
+  },
+  {
     role: "Applied AI-ML and Backend Engineer",
     company: "Wanderlust",
     type: "Freelance",
@@ -99,12 +109,12 @@ export const experiences = [
     role: "AI Engineer Intern",
     company: "Matiks",
     type: "Internship",
-    date: "May 2023 – Aug 2023",
+    date: "November 2024 – January 2025",
     location: "Remote · Bengaluru, India",
     bullets: [
       "Developed a pipeline to automate aptitude and quant question generation using multi-LLM pipelines.",
       "[[Reduced LLM hallucinations by 99%]] via validation and checks across the pipeline.",
-      "[[Optimised latency to 10 ms]] for generation, manipulation and storage of 1 question.",
+      "[[Optimised the API latency to 30 sec]] for the pipeline. 10 concurrent generation processes handled.",
     ],
   },
 ];
