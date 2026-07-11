@@ -1,0 +1,111 @@
+This is my portfolio website. I want to make the following changes to it:
+1. Increase spce between the section names in the navbar. Distance between logo and About and Contact and Theme toggle should be equal and all the section links should be equally spaced.
+2. Hero section:
+- Change Utkarsh Chaudhary to "Hi. I am Utkarsh Chaudhary" to give a smoother introduction.
+- The github, linkedin and mail icons to be white in dark mode and black in dark mode. Also add a button for my Leetcode, Codeforces and Kaggle profile
+- Fix the "View My Work" button spacing.
+
+3. About Me section:
+- Ensure that the section is similarly wide as all other sections. As we moce down the website, the width should not shrink or expand.
+
+4. Professional Experience Section:
+- For the Wanderlust card, update the "Remote" to "Hybrid" and add location as well, i.e. Tokyo, Japan. Experience for wanderlust is as follows:
+DMM-CCG: Engineered an agentic workflow powered by Gemini 3 and GPT 4o for IP safe poster generation. Extensive preprocessing with IP masking and ControlNet conditioning to prevent generation of IP pixels without sacrificing aesthetic value. Used critic-actor validation to reduce IP violations by 98%; applied orchestration with ephemeral agents for cross verification to increase critic precision to 97%. Improved generation throughput by 40% using token caching, and automated 90% of manual generation.
+
+NHK Japan: Engineered a realtime detection and analysis producer–consumer pipeline for soccer analytics. Finetuned YOLO models for player, ball and field detection and developed a pipeline combining YOLO, ByteTrack and Alphapose. Orchestrated a queuing based system for batch frame processing and inter-batch tracker id consistency while maintaing a 22FPS output rate, 97% detection accuracy and sub 3 second latency. Scaled the system to 50K+ frames processed daily.
+
+Image Magic Japan: Developed and optimised algorithms for colour counting, outpainting and upscaling of large images (8K x 8K) using image tiling, caching and multiprocessing. Engineered high performance APIs using GPU sharding, proxy servers, and key-based jobs to achieve 87% latency reduction, 96% performance increase and scaled concurrency to 200+ requests/min with <3% API fault rate.
+
+Nisshin Oillio: Developed LSTM-based demand forecasting models with 7.26% mean deviation on a dataset of 1M rows and 1500 features. Applied extensive data preprocessing like feature selection, engineering and correlation analysis and transformations. Improved predictive accuracy by 56% over ARIMA baselines.
+
+GMR: Developed a LiDAR-to-mesh generation pipeline using DBSCAN for segmentation of point clouds and a weighted cloth-drop + surface revolving algorithms inspired from poisson approximations and blender physics. Delivered 98% geometric fidelity (Level of Design = 2.5) and 2.3× faster reconstruction than prior systems.
+
+- For Matiks, update the "On-site" to "Remote" and add location as well, i.e. Bengaluru, India. Experience for Matiks is as follows:
+Developed a pipeline to automate aptitude and quant question generation using multi LLM pipelines.
+Reduced LLM hallucinations by 99% via validation and checks across the pipeline.
+Optimised the latency to 10 ms for generation, manipulation and storage of 1 question.
+
+- Experience points in each card should be enumerated with bullet points. Bullet should be a solid white circle.
+- Highlight the metrics in orange.
+- Fix the error of <ul> inside <></> tag.
+
+5. Selected Projects section:
+- The order of projects should be:
+Outsource AI:
+	Description: An autnomous agentic AI powered virtual marketing department that runs in the cloud and manages all marekting needs for a growing business. Focus on the product while Outsource focuses on bringinf it to your users. Outsource plans, executes and analyses campaigns across platforms to ensure a robust and always improving marketing team that you can trust.
+	Tags: PydanticAI, Ollama, Gemini, FastAPI, Redis, PlayWright, Supabase, Next.js
+	GitHub Repo: https://github.com/coder-utkarshchaudhary/outsource-ai-backend
+	
+GTM Strategy Optimiser:
+	Description: An RL environment that simulates Go-To-Market (GTM) strategy optimization for product launches. Agents learn to allocate marketing budgets, target customer segments, craft messaging, run experiments, and adjust pricing to maximize revenue under uncertainty.
+	Tags: GPT, OpenEnv, FastAPI, HuggingFace, Docker
+	GitHub Repo: https://github.com/coder-utkarshchaudhary/gtm-strategy-optimiser
+
+Pattern Proof:
+	Description: Pattern Proof is an automated dark-pattern audit platform that analyzes websites against the Mathur Taxonomy using static analysis, dynamic exploration, state-transition reasoning, network inspection, and evidence-backed reporting.
+	Tags: PydanticAI, Ollama, Claude, Ultralytics YOLO, FastAPI, Redis, Kafka, PlayWright, BeautifulSoap, Supabase, Docker, Docker-Compose
+	GitHub Repo: https://github.com/coder-utkarshchaudhary/pattern-proof
+	
+VORTEX:
+	Description: AI powered operational management system for ITBP to enhance national security via intelligent border surveillance, patrolling, threat detection and optimised AI-human communication via detailed report generation.
+	Tags: Pytorch, Pix2Pix Upsample GANs, VAEs, Ultralytics YOLO, Optical Flow, Ant Colony Optimisation, Aerial Imaging.
+	GitHub Repo: https://github.com/coder-utkarshchaudhary/VORTEX
+	
+AdWise (which is RL-Powered RTB right now):
+	Description: Customised implementation of Fine Grained Adaptive Bidding with Twin Delayed Deep Deterministic policy to maximise RoI for Demand Side Platforms. Developed an RL powered solution with heavy compute constraints like 5ms time and 512KB space  
+	Tags: Reinforcement Learning, Deep-Q RL, Systems Engineering, GBMs, XGBoost, Random Forests, Feature Engineering
+	GitHub Repo: https://github.com/coder-utkarshchaudhary/An-RL-powered-optimisation-of-RTB-systems
+
+LunarSpectra:
+	Description: A CNN and Variation Deep Embeddings ensemble powered system for mineral detection and indentification on the lunar surface using hyperspectral images captured by ISRO's Chandrayan 2's IIRS camera. Processes the relation between wavelength vs reflectance spectra across 256 channels and produces a 98% accurate mineral identity.
+	Tags: Pytorch, CNN, VAEs, Hyperspectral Images, Astronomy
+	GitHub Repo: https://github.com/coder-utkarshchaudhary/LunarSpectra-Mineral-Clusters-and-Composition-Mapper
+
+CheckMeUp (Under Development):
+	Description: A token based appointment system for Indian clinics.
+	Tags: Software Engineering
+	GitHub Repo: https://github.com/coder-utkarshchaudhary/checkmeup
+
+- This section should be arranged in a 2 column grid with required number of rows and the projects should be filled in a row major order.
+- Change the colour of project names to Orange.
+- Use the glow like vibe of Research Interest section here as well.
+
+6. Technical Expertise Section.
+- Change the layout of this section into 4 column cards.
+- First card is programming languages: Python, Java, C++, Typescript, SQL
+- Second card is AI-ML Tech and Frameworks: PyTorch, Scikit-Learn, OpenCV, LangGraph, CrewAI, Transformers and ViT, Autoencoders, Diffusion, GANs, VAEs, LLMs, RAGs, Agents, OpenAI Gym, OpenEnv, HuggingFace, Neo4j
+- Third card is Development Tech and Frameworks: Tailwind CSS, Next.js, Node.js, FastAPI, MongoDB, PostgreSQL, Redis
+- Fourth card is DevOps: Docker, Kubernetes, Ansible, Terraform, Amazon Web Services, Google Cloud Platform
+
+7. Research Interests:
+- Move this section above technical expertise
+- Remove Quantitative Finance, Multimodal AI, Agentic Systems, RAG systems cards.
+- Arrange the remaining cards in a single row with 4 cards.
+- Add to the section the current research projects I am working on:
+### **Diffusion Purification of Hyperspectral Images using a specialised physics informed VAE**
+
+* This approach targets the resolution of scientific hallucinations and sensor artifacts in hyperspectral astronomical data, specifically within the Chandrayaan-2 IIRS dataset.
+* It introduces a dual-stream Physics-Informed Variational Autoencoder (PI-VAE) that structurally decouples spatial and spectral streams to preserve data integrity.
+* The custom PI-VAE is paired with Latent Diffusion Models to mathematically project corrupted sensor data back onto valid, physically sound spectral manifolds.
+* By leveraging diffusion purification, the system acts as an advanced, structurally novel denoising mechanism to correct saturation errors in lunar spectroscopy.
+* Tags -> Diffusion Models, VAE, Hyperspectral Images
+
+---
+
+### **SmolLDM - Distilled from SoTA zero-1-to-3 for efficient self-supervised learning and inference for 3D Scene Composition**
+* This architecture addresses compute and VRAM bottlenecks in single-image 3D generation by engineering a highly compressed, efficient Latent Diffusion Model.
+* The core training strategy involves distilling a frozen teacher model using synthetic datasets and aggressively benchmarking against larger models like Zero-1-to-3.
+* It integrates Latent Consistency Models into the pipeline to drastically reduce the required inference steps, facilitating rapid 3D geometry hallucination.
+* Advanced planned upgrades include incorporating constrained voxel fields and provable manifold isometry to guarantee robust out-of-distribution generalization.
+* Tags -> Diffusion Models, Teacher-student distillation, 3D Vision
+
+8. Footer:
+- Remove the socials icons from here.
+
+Additional Requsts:
+The website looks empty. Ensure that when laoded, the website occupies 90% vw.
+
+# INSTRUCTIONS:
+This is a visual project. Use vision agents and browser control to see what you are implementing. The website should look clean, aesthetic and appealing.
+Create detailed task tickets using opus and implement them using a team of intercommunication sonnet agents.
+Critique and question me until you and I are 95% on the same page of what is to be implemented.

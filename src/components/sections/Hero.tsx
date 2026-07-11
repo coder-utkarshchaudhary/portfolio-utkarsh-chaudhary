@@ -171,7 +171,7 @@ export const Hero = () => {
               <div className="relative w-72 h-96 md:w-[550px] md:h-[750px] rounded-2xl overflow-hidden border border-white/20 shadow-2xl backdrop-blur-sm group">
                 <div className="absolute inset-0 bg-gradient-to-br from-primary/10 to-transparent z-10 pointer-events-none"></div>
                 <img
-                  src="/profile.jpeg"
+                  src="/personal.jpeg"
                   alt="Utkarsh Chaudhary"
                   className="relative z-0 object-cover w-full h-full"
                   onError={(e) => {
